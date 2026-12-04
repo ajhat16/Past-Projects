@@ -1,0 +1,95 @@
+{
+    "version": 4,
+    "lines": [
+        [
+            {
+                "id": "repo-1",
+                "type": "git-root-dir",
+                "color": "cyan",
+                "metadata": {
+                    "hide": "no-git"
+                }
+            },
+            {
+                "id": "sep-1",
+                "type": "separator",
+                "color": "brightBlack"
+            },
+            {
+                "id": "branch-1",
+                "type": "git-branch",
+                "color": "green",
+                "metadata": {
+                    "hide": "no-git"
+                }
+            },
+            {
+                "id": "sep-2",
+                "type": "separator",
+                "color": "brightBlack"
+            },
+            {
+                "id": "changes-1",
+                "type": "git-changes",
+                "color": "yellow",
+                "metadata": {
+                    "hide": "no-git"
+                }
+            },
+            {
+                "id": "sep-3",
+                "type": "separator",
+                "color": "brightBlack"
+            },
+            {
+                "id": "cwd-1",
+                "type": "current-working-dir",
+                "color": "brightBlack"
+            }
+        ],
+        [
+            {
+                "id": "model-1",
+                "type": "model",
+                "color": "ansi256:207",
+                "bold": true
+            },
+            {
+                "id": "sep-4",
+                "type": "separator",
+                "color": "brightBlack"
+            },
+            {
+                "id": "ctx-1",
+                "type": "custom-command",
+                "commandPath": "__SL_EXTRA__ ctx",
+                "preserveColors": true
+            }
+        ],
+        [
+            {
+                "id": "limits-1",
+                "type": "custom-command",
+                "commandPath": "__SL_EXTRA__ limits",
+                "preserveColors": true
+            }
+        ]
+    ],
+    "flexMode": "full-minus-40",
+    "compactThreshold": 60,
+    "colorLevel": 2,
+    "inheritSeparatorColors": false,
+    "globalBold": false,
+    "powerline": {
+        "enabled": false,
+        "separators": [
+            ""
+        ],
+        "separatorInvertBackground": [
+            false
+        ],
+        "startCaps": [],
+        "endCaps": [],
+        "autoAlign": false
+    }
+}

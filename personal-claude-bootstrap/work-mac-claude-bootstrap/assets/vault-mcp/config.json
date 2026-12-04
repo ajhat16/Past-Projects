@@ -1,0 +1,12 @@
+{
+  "vault_root": "__VAULT_ROOT__",
+  "excluded_dirs": [".obsidian", ".claude", ".trash", ".git"],
+  "max_results": 10,
+  "schema": {
+    "required_fields": ["type", "status", "domain", "summary", "updated", "tags"],
+    "types": ["guide", "reference", "research", "log", "moc", "project"],
+    "statuses": ["active", "draft", "archived"],
+    "domains": ["general"],
+    "name_exempt_patterns": ["^session-\\d{4}-\\d{2}-\\d{2}(_\\d+)?$", "^v\\d+\\.\\d+(\\.\\d+)?$"]
+  }
+}
